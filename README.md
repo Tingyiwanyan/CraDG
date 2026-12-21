@@ -1,13 +1,6 @@
 # MIDI
-This is the official codebase for **MIDI: Attention-Guided Mechanism-Interpretable Drug-Gene Interaction (MIDI) Modeling for Cancer Drug Response Prediction and Target Effect Explanation**.
+This is the official codebase for **Cross-Attention Guided Drug-Gene Interaction(CraDG) Modeling for Cancer Drug Response Prediction and Target Inference**.
 
-
-[![Webserver](https://img.shields.io/badge/Webserver-blue)](https://ai.swmed.edu/projects/midi/)
-
-## Introduction
-MIDI is an AI model trained on CCLE dataset to analyse the targeting relationship between drug molecules against genetic patterns. It can be used to predict cancer drug response, provide explaination of the molecular binding cite and detect the drug targeted genes.
-
-MIDI is now available for a brief demo in our webserver: https://ai.swmed.edu/projects/midi/ 
 
 
 
@@ -23,7 +16,7 @@ d. Detailed illustration for Drug-Gene cross-attention architecture design for i
 
 ## Installation
 
-MIDI works with Python >= 3.11.9 Please make sure you have the correct version of Python, and with anaconda and Geneformer installed
+CraDG works with Python >= 3.11.9 Please make sure you have the correct version of Python, and with anaconda and Geneformer installed
 
 ```bash
 conda create -n "envtest" python=3.11.9
@@ -32,7 +25,7 @@ bash requirement.txt
 ```
 
 ## Tutorial
-The tutorial for running MIDI is listed step-by-step in [MIDI_tutorial.ipynb](MIDI_tutorial.ipynb)
+The tutorial for running MIDI is listed step-by-step in [CraDG_tutorial.ipynb](CraDG_tutorial.ipynb)
 
 Our pre-trained model parameters are stored [here](Pre_train_model) 
 
