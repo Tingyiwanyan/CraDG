@@ -25,9 +25,7 @@ bash requirement.txt
 ```
 
 ## Tutorial
-The tutorial for running MIDI is listed step-by-step in [CraDG_tutorial.ipynb](CraDG_tutorial.ipynb)
+The tutorial for running CraDG is listed step-by-step in [CraDG_tutorial.ipynb](CraDG_tutorial.ipynb)
 
 Our pre-trained model parameters are stored [here](Pre_train_model) 
 
-
-## Acknowledgements
