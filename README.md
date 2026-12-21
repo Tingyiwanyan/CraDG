@@ -1,4 +1,4 @@
-# MIDI
+# CraDG
 This is the official codebase for **Cross-Attention Guided Drug-Gene Interaction(CraDG) Modeling for Cancer Drug Response Prediction and Target Inference**.
 
 
